@@ -33,12 +33,34 @@ Review the API documentation detailing the JSON data exchange between frontend a
 ## Code Contributions that I'm proud of 
 This solution starts with performing database queries to ensure data integrity and prevent duplicates when creating new reviews. These checks help in keeping the database organized, providing clear feedback to users, and avoiding unnecessary database operations. 
 
-<img width="604" alt="Screenshot 2024-04-22 at 5 09 43 PM" src="https://github.com/SamWachira1/airdnd/assets/82975601/49093303-4d85-492c-b84d-50d150da78e7">
+<img width="400" alt="Screenshot 2024-04-22 at 5 09 43 PM" src="https://github.com/SamWachira1/airdnd/assets/82975601/49093303-4d85-492c-b84d-50d150da78e7">
 
-<img width="374" alt="Screenshot 2024-04-22 at 5 10 17 PM" src="https://github.com/SamWachira1/airdnd/assets/82975601/aa0869c2-2538-47a4-92cc-abf100789887">
+<img width="300" alt="Screenshot 2024-04-22 at 5 10 17 PM" src="https://github.com/SamWachira1/airdnd/assets/82975601/aa0869c2-2538-47a4-92cc-abf100789887">
 
-<img width="294" alt="Screenshot 2024-04-22 at 5 13 07 PM" src="https://github.com/SamWachira1/airdnd/assets/82975601/4d232493-7c81-4844-86d6-da5a39a7287f">
+<img width="200" alt="Screenshot 2024-04-22 at 5 13 07 PM" src="https://github.com/SamWachira1/airdnd/assets/82975601/4d232493-7c81-4844-86d6-da5a39a7287f">
 
+## Getting Started 
+
+1. Clone this repository: [StayScape Repository](https://github.com/SamWachira1/airdnd)
+2. Install dependencies for the backend and frontend by navigating to each directory in separate terminals and running npm install
+3. Create a .env file using the provided .envexample.
+4. Set up your database with information from your .env file and then run the following commands:
+npx dotenv sequelize db:create
+npx dotenv sequelize db:migrate
+npx dotenv sequelize db:seed:all
+5. Start the app with npm start.
+
+## Features
+### Spots 
+* Users have the ability to create a Spot.
+* Users can view other Spots.
+* Users are able to update their Spot.
+* Users have the option to delete their Spot.
+
+## Reviews 
+* Users have the capability to create Reviews for Spots.
+* Users can access and view all Reviews associated with a Spot.
+* Users are empowered to delete their Review(s) linked to a Spot.
 
 
 
