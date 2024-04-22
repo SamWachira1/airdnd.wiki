@@ -9,7 +9,7 @@
 * 💡Getting Started
 * 💡Features 
 
-## [Database Schema](https://github.com/SamWachira1/airdnd/blob/main/README.md)
+## [Database Schema](https://github.com/SamWachira1/airdnd/wiki/Database-Schema)
 Explore the structure of the PostgreSQL database supporting StayScape 
 ## [API Docs ](https://github.com/SamWachira1/airdnd/blob/main/README.md)
 
