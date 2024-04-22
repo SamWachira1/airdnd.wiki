@@ -31,8 +31,13 @@ Review the API documentation detailing the JSON data exchange between frontend a
 <img width="1440" alt="Screenshot 2024-04-22 at 4 38 12 PM" src="https://github.com/SamWachira1/airdnd/assets/82975601/66096e20-36a5-4578-b1bf-d45eff3f0169">
 
 ## Code Contributions that I'm proud of 
+This solution starts with performing database queries to ensure data integrity and prevent duplicates when creating new reviews. These checks help in keeping the database organized, providing clear feedback to users, and avoiding unnecessary database operations. 
 
+<img width="604" alt="Screenshot 2024-04-22 at 5 09 43 PM" src="https://github.com/SamWachira1/airdnd/assets/82975601/49093303-4d85-492c-b84d-50d150da78e7">
 
+<img width="374" alt="Screenshot 2024-04-22 at 5 10 17 PM" src="https://github.com/SamWachira1/airdnd/assets/82975601/aa0869c2-2538-47a4-92cc-abf100789887">
+
+<img width="294" alt="Screenshot 2024-04-22 at 5 13 07 PM" src="https://github.com/SamWachira1/airdnd/assets/82975601/4d232493-7c81-4844-86d6-da5a39a7287f">
 
 
 
