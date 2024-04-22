@@ -42,13 +42,10 @@ This solution starts with performing database queries to ensure data integrity a
 ## Getting Started 
 
 1. Clone this repository: [StayScape Repository](https://github.com/SamWachira1/airdnd)
-2. Install dependencies for the backend and frontend by navigating to each directory in separate terminals and running npm install
-3. Create a .env file using the provided .envexample.
-4. Set up your database with information from your .env file and then run the following commands:
-npx dotenv sequelize db:create
-npx dotenv sequelize db:migrate
-npx dotenv sequelize db:seed:all
-5. Start the app with npm start.
+2. Once the repo is cloned, run `cd <new-project-name> && npm install` to install
+dependencies. You will probably also want to run `git init`.
+To run the app, type `npm run dev` in the front end directory.
+3. Start the app in the backend with `npm start`.
 
 ## Features
 ### Spots 
