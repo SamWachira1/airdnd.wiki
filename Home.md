@@ -11,7 +11,7 @@
 
 ## [Database Schema](https://github.com/SamWachira1/airdnd/wiki/Database-Schema)
 Explore the structure of the PostgreSQL database supporting StayScape 
-## [API Docs ](https://github.com/SamWachira1/airdnd/blob/main/README.md)
+## [API Docs ](https://github.com/SamWachira1/airdnd/wiki/API-Docs)
 
 Review the API documentation detailing the JSON data exchange between frontend and backend routes.
 ## [Technologies Used ](https://github.com/SamWachira1/airdnd/wiki/Home/_edit)
